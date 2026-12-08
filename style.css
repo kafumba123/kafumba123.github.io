@@ -1,0 +1,82 @@
+
+/* Tutorial 2: Format background and text */
+body {
+    background-color: #EAF4FF;
+    color: #1F2D3D;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Tutorial 2: Header formatting */
+header {
+    background-color: #1F2D3D;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: #1F2D3D;
+}
+
+/* Tutorial 2: Navigation list formatting */
+nav {
+    background-color: #304866;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tutorial 2: Contextual selector */
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+/* Tutorial 2: Hyperlink pseudo-classes */
+nav a:link,
+nav a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #FFD700;
+    text-decoration: underline;
+}
+
+/* Tutorial 2: Attribute selector */
+a[href="index.html"] {
+    font-weight: bold;
+}
+
+/* Tutorial 2: Pseudo-element */
+p::first-letter {
+    font-size: 1.1em;
+}
+
+/* Tutorial 2: Card formatting */
+.card {
+    background-color: white;
+    border: 1px solid #B8CCE0;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Tutorial 2: Footer formatting */
+footer {
+    background-color: #1F2D3D;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}

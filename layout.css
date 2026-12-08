@@ -1,0 +1,96 @@
+
+/* Tutorial 3: Block layout */
+main {
+    display: block;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Tutorial 3: Floating element */
+.profile-photo {
+    float: right;
+    width: 180px;
+    max-width: 100%;
+    margin: 0 0 15px 20px;
+    border-radius: 10px;
+}
+
+/* Tutorial 3: Floated layout and clearing */
+.introduction::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Tutorial 3: Grid layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Tutorial 3: Relative positioning */
+.card {
+    position: relative;
+    min-width: 0;
+}
+
+/* Tutorial 3: Absolute positioning */
+.card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    background-color: #304866;
+    border-radius: 50%;
+}
+
+/* Tutorial 3: Handle overflow */
+.card {
+    overflow-wrap: break-word;
+    overflow: hidden;
+}
+
+/* Tutorial 5: Flexbox navigation */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tutorial 5: Responsive tablet layout */
+@media screen and (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-photo {
+        width: 140px;
+    }
+}
+
+/* Tutorial 5: Responsive mobile layout */
+@media screen and (max-width: 480px) {
+    main {
+        padding: 12px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .profile-photo {
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+}
+
